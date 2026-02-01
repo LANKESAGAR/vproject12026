@@ -140,7 +140,7 @@ const ValentineCard = () => {
               alt="Happy"
               className="w-40 h-40 mx-auto mb-4"
             /> */}
-            <h1 className="text-3xl font-bold text-pink-600">Hehe, I knew it! ❤️</h1>
+            <h1 className="text-3xl font-bold text-pink-600">Hehe, I knew it! Chinthalluluuuuu ❤️</h1>
             <p className="mt-2 text-gray-500 italic">Get ready for the best date ever!</p>
           </motion.div>
         )}
